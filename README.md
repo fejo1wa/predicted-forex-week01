@@ -1,5 +1,9 @@
 # Meridian Carry Compass
 
+[![make.fun bounty](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/fejo1wa/predicted-forex-week01/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/fejo1wa/predicted-forex-week01/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
+
 A live paper-trading entry for **predicted-forex-week-01** on
 [predicted.gg](https://predicted.gg): a small, slow, diversified forex bot
 built for a scoring rule that hates variance.
